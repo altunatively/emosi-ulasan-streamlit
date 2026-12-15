@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.40
+pandas
+numpy
+torch
+transformers>=4.40
+peft>=0.10
+scikit-learn
+lime
+plotly
+sentencepiece

@@ -1,0 +1,155 @@
+{
+ "models": [
+  {
+   "name": "TF-IDF + regresi logistik",
+   "method": "tfidf_lr",
+   "base": "scikit-learn",
+   "n_seeds": 5,
+   "f1": 0.6216118763439595,
+   "f1_sd": 0.01802770241912301,
+   "acc": 0.6538606403013183,
+   "acc_sd": 0.01722932280449368,
+   "sent_f1": 0.9460219194907926,
+   "cm": [
+    [
+     39,
+     13,
+     0,
+     1,
+     14
+    ],
+    [
+     16,
+     49,
+     8,
+     2,
+     14
+    ],
+    [
+     1,
+     5,
+     140,
+     21,
+     9
+    ],
+    [
+     1,
+     2,
+     18,
+     59,
+     0
+    ],
+    [
+     16,
+     30,
+     3,
+     2,
+     68
+    ]
+   ],
+   "eval_note": "Rerata 5 seed; matriks dari seed 0"
+  },
+  {
+   "name": "IndoBERT-LoRA, satu kepala (emosi)",
+   "method": "lora1",
+   "base": "indobenchmark/indobert-base-p1",
+   "proposed": 0,
+   "active": 0,
+   "n_seeds": 1,
+   "f1": 0.6573339883221052,
+   "acc": 0.6911487758945386,
+   "sent_f1": 0.96421642518931,
+   "cm": [
+    [
+     40,
+     10,
+     3,
+     0,
+     14
+    ],
+    [
+     7,
+     49,
+     7,
+     2,
+     24
+    ],
+    [
+     0,
+     0,
+     158,
+     16,
+     2
+    ],
+    [
+     0,
+     0,
+     33,
+     47,
+     0
+    ],
+    [
+     16,
+     25,
+     5,
+     0,
+     73
+    ]
+   ],
+   "eval_note": "Seed 0",
+   "trained_at": null,
+   "note": "epoch terbaik 2, F1 validasi 0.6526"
+  },
+  {
+   "name": "IndoBERT-LoRA, dua kepala",
+   "method": "lora2",
+   "base": "indobenchmark/indobert-base-p1",
+   "proposed": 1,
+   "active": 1,
+   "n_seeds": 1,
+   "f1": 0.6631131884614756,
+   "acc": 0.6986817325800376,
+   "sent_f1": 0.9698595146871009,
+   "cm": [
+    [
+     42,
+     11,
+     2,
+     0,
+     12
+    ],
+    [
+     12,
+     44,
+     6,
+     2,
+     25
+    ],
+    [
+     0,
+     0,
+     158,
+     15,
+     3
+    ],
+    [
+     0,
+     0,
+     30,
+     50,
+     0
+    ],
+    [
+     16,
+     23,
+     3,
+     0,
+     77
+    ]
+   ],
+   "eval_note": "Seed 0",
+   "trained_at": null,
+   "note": "epoch terbaik 2, F1 validasi 0.6702"
+  }
+ ]
+}
